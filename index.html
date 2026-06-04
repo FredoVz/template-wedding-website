@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wini Wedding</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+    <!-- My Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Work+Sans:wght@100;300;400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- simplyCountdown -->
+    <link rel="stylesheet" href="./countdown/simplyCountdown.theme.default.css" />
+    <script src="./countdown/simplyCountdown.min.js"></script>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Hero Section Start -->
+    <section id="hero" class="hero w-100 h-100 p-3 mx-auto text-center d-flex justify-content-center align-items-center text-white">
+      <main>
+        <h4>Kepada <span>Bapak/Ibu/Saudara/i, </span></h4>
+        <h1>Wilfredo & Fulani</h1>
+        <p>Akan melangsungkan resepsi pernikahan dalam:</p>
+        <div class="simply-countdown"></div>
+        <a href="#home" class="btn btn-lg mt-4" onClick="enableScroll()">Lihat Undangan</a>
+      </main>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-md bg-transparent sticky-top mynavbar">
+      <div class="container">
+        <a class="navbar-brand" href="#">Wini</a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Wini</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link" href="#home">Home</a>
+              <a class="nav-link" href="#info">Info</a>
+              <a class="nav-link" href="#story">Story</a>
+              <a class="nav-link" href="#gallery">Gallery</a>
+              <a class="nav-link" href="#rsvp">RSVP</a>
+              <a class="nav-link" href="#gifts">Gifts</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Home Section Start -->
+    <section id="home" class="home">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 text-center">
+            <h2>Acara Pernikahan</h2>
+            <h3>Diselenggarakan pada 20 November 2026 di Surabaya, Jawa Timur</h3>
+            <p>Oleh karena itu dengan segala hormat, kami bermaksud untuk mengundang Bapak/Ibu Saudara/i, untuk hadir pada acara pernikahan kami.</p>
+          </div>
+        </div>
+
+        <div class="row couple">
+          <div class="col-lg-6">
+            <div class="row">
+              <div class="col-8 text-end">
+                <h3>Wilfredo Alexander Sutanto</h3>
+                <p>Putra dari Bpk. Alexander Sutanto & Ibu Lestari</p>
+                <p>
+                  Putra dari Bpk. Alexander Sutanto <br />
+                  dan <br />
+                  Ibu Lestari
+                </p>
+              </div>
+              <div class="col-4">
+                <img src="./img/Wilfredo.jpeg" alt="Wilfredo Alexander Sutanto" class="img-responsive rounded-circle" />
+              </div>
+            </div>
+          </div>
+
+          <span class="heart"><i class="bi bi-heart-fill"></i></span>
+
+          <div class="col-lg-6">
+            <div class="row">
+              <div class="col-4">
+                <img src="./img/Lisa.png" alt="Lisa Blackpink" class="img-responsive rounded-circle" />
+              </div>
+              <div class="col-8">
+                <h3>Fulani Fulana</h3>
+                <p>Putri dari Bpk. Alexander Sutanto & Ibu Lestari</p>
+                <p>
+                  Putri dari Bpk. Alexander Sutanto <br />
+                  dan <br />
+                  Ibu Lestari
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Home Section End -->
+
+    <!-- Info Section Start -->
+    <section id="info" class="info">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <h2>Informasi Acara</h2>
+            <p class="alamat">
+              Alamat: DoubleTree by Hilton Surabaya <br />
+              Jl. Tunjungan No.12, Genteng, Kec. Genteng, Surabaya
+            </p>
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7915.718359096303!2d112.7370138!3d-7.256863299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7f95d4adc47e7%3A0xb308f9396b980bb1!2sDoubleTree%20by%20Hilton%20Surabaya!5e0!3m2!1sid!2sid!4v1780566460728!5m2!1sid!2sid"
+              width="100%"
+              height="250"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+
+            <a href="https://maps.app.goo.gl/hxayhEj2EFeBLE9s5" target="_blank" class="btn btn-light btn-sm my-4">Klik untuk membuka peta</a>
+            <p class="description">Diharapkan untuk tidak salah alamat dan tanggal. Manakala tiba di tujuan namun tidak ada tanda-tanda sedang dilangsungkan pernikahan, boleh jadi anda salah jadwal, atau salah alamat.</p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-md-5 col-10">
+            <div class="card text-center text-bg-light mb-5">
+              <div class="card-header">Pemberkatan Nikah</div>
+              <div class="card-body">
+                <div class="row justify-content-center">
+                  <div class="col-md-6">
+                    <i class="bi bi-clock d-block"></i>
+                    <span>08.00 - 10.00</span>
+                  </div>
+                  <div class="col-md-6">
+                    <i class="bi bi-calendar3 d-block"></i>
+                    <span>Minggu, 20 November 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">Saat acara pemberkatan nikah diharapkan untuk kondusif menjaga keamanan dan ketenangan seluruh prosesi</div>
+            </div>
+          </div>
+          <div class="col-md-5 col-10">
+            <div class="card text-center text-bg-light">
+              <div class="card-header">Resepsi</div>
+              <div class="card-body">
+                <div class="row justify-content-center">
+                  <div class="col-md-6">
+                    <i class="bi bi-clock d-block"></i>
+                    <span>11.00 - Selesai</span>
+                  </div>
+                  <div class="col-md-6">
+                    <i class="bi bi-calendar3 d-block"></i>
+                    <span>Minggu, 20 November 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">Saat acara pemberkatan nikah diharapkan untuk kondusif menjaga keamanan dan ketenangan seluruh prosesi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Info Section End -->
+
+    <!-- Story Section Start -->
+    <section id="story" class="story">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <span>Bagaimana Cinta Kami Bersemi</span>
+            <h2>Cerita Kami</h2>
+            <p>Ini adalah cerita masing-masing kami dari awal sampai kami bertemu</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <ul class="timeline">
+              <!-- Story 1 -->
+              <li>
+                <div class="timeline-image" style="background-image: url(./img/smadm.jpg)"></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>Pertama Kami Bertemu</h3>
+                    <span>1 Juni 2000</span>
+                  </div>
+                  <div class="timeline-body">Cerita kami mulai serius bertemu di kampus di Surabaya. Kami bertemu di kampus di Surabaya. Kami bertemu di kampus di Surabaya.</div>
+                </div>
+              </li>
+              <!-- Story 2 -->
+              <li class="timeline-inverted">
+                <div class="timeline-image" style="background-image: url(./img/sman23.jpg)"></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>Mulai Serius</h3>
+                    <span>1 Januari 2005</span>
+                  </div>
+                  <div class="timeline-body">Cerita kami pertama kali bertemu di sekolah menengah pertama di Surabaya. Kami bertemu di sekolah menengah pertama di Surabaya. Kami bertemu di sekolah menengah pertama di Surabaya.</div>
+                </div>
+              </li>
+              <!-- Story 3 -->
+              <li>
+                <div class="timeline-image" style="background-image: url(https://picsum.photos/300/300)"></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>Tunangan</h3>
+                    <span>7 November 2009</span>
+                  </div>
+                  <div class="timeline-body">Cerita kami mulai tunangan di tempat kerja yang sama di Surabaya. Kami bertemu di tempat kerja yang sama di Surabaya. Kami bertemu di tempat kerja yang sama di Surabaya.</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Story Section End -->
+
+    <!-- Gallery Section Start -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <span>Memori Kisah Kami</span>
+            <h2>Gallery Foto</h2>
+            <p>Ini adalah galeri masing-masing kami dari awal sampai kami bertemu</p>
+          </div>
+        </div>
+
+        <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center">
+          <div class="col mt-3">
+            <a href="./img/gallery/Wilfredo.jpeg" data-toggle="lightbox" data-caption="Wilfredo Alexander Sutanto" data-gallery="mygallery">
+              <img src="./img/gallery/thumbnail/Wilfredo.jpeg" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" style="height: 400px; object-fit: cover" />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a href="./img/gallery/Lisa.png" data-toggle="lightbox" data-caption="Fulani Fulana" data-gallery="mygallery">
+              <img src="./img/gallery/thumbnail/Lisa.png" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" style="height: 400px; object-fit: cover" />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a href="https://picsum.photos/id/300/1200/768" data-toggle="lightbox" data-caption="This describes the image">
+              <img src="https://picsum.photos/id/300/300/400" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" data-gallery="mygallery" />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a href="https://picsum.photos/id/301/1200/768" data-toggle="lightbox" data-caption="This describes the image" data-gallery="mygallery">
+              <img src="https://picsum.photos/id/301/300/400" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a href="https://picsum.photos/id/302/1200/768" data-toggle="lightbox" data-caption="This describes the image" data-gallery="mygallery">
+              <img src="https://picsum.photos/id/302/300/400" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a href="https://picsum.photos/id/304/1200/768" data-toggle="lightbox" data-caption="This describes the image" data-gallery="mygallery">
+              <img src="https://picsum.photos/id/304/300/400" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a href="https://picsum.photos/id/305/1200/768" data-toggle="lightbox" data-caption="This describes the image" data-gallery="mygallery">
+              <img src="https://picsum.photos/id/305/300/400" alt="Wilfredo Alexander Sutanto" class="img-fluid w-100 rounded" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery Section End -->
+
+    <!-- RSVP Section Start -->
+    <section id="rsvp" class="rsvp">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <h2>Konfirmasi Kehadiran</h2>
+            <p>Isi form di bawah ini untuk melakukan konfirmasi kehadiran.</p>
+          </div>
+        </div>
+
+        <form class="row row-cols-md-auto g-3 align-items-center justify-content-center" method="POST" action="https://script.google.com/macros/s/AKfycbwy3--ozadWchWmH9DVgiloWR7Kvjga3BD6c_4hb9Np7xWu3y8pIVqSHPLQ5ONtnwA/exec" id="my-form">
+          <div class="col-12">
+            <div class="mb-3">
+              <label for="nama" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="nama" name="nama" />
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="mb-3">
+              <label for="jumlah" class="form-label">Jumlah</label>
+              <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="5" length="1" value="1" />
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="mb-3">
+              <label for="status" class="form-label">Konfirmasi</label>
+              <select name="status" id="status" class="form-select">
+                <option selected>Pilih salah satu</option>
+                <option value="Hadir">Hadir</option>
+                <option value="Tidak Hadir">Tidak Hadir</option>
+              </select>
+            </div>
+          </div>
+          <div class="col-12" style="margin-top: 35px">
+            <button type="submit" class="btn btn-primary">Kirim</button>
+          </div>
+        </form>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-md-6">
+            <div id="disqus_thread"></div>
+            <script>
+              /**
+               *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR PLATFORM OR CMS.
+               *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: https://disqus.com/admin/universalcode/#configuration-variables    */
+              /*
+    var disqus_config = function () {
+    this.page.url = PAGE_URL;  // Replace PAGE_URL with your page's canonical URL variable
+    this.page.identifier = PAGE_IDENTIFIER; // Replace PAGE_IDENTIFIER with your page's unique identifier variable
+    };
+    */
+              (function () {
+                // DON'T EDIT BELOW THIS LINE
+                var d = document,
+                  s = d.createElement("script");
+                s.src = "https://fredo-wedding.disqus.com/embed.js";
+                s.setAttribute("data-timestamp", +new Date());
+                (d.head || d.body).appendChild(s);
+              })();
+            </script>
+            <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- RSVP Section End -->
+
+    <!-- Gifts Section Start -->
+    <section id="gifts" class="gifts">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <span>Ungkapan Tanda Kasih</span>
+            <h2>Kirim Hadiah</h2>
+            <p>Silahkan kirim hadiah melaui pembayaran dibawah ini</p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center text-center">
+          <div class="col-md-6">
+            <ul class="list-group">
+              <li class="list-group-item">
+                <div class="fw-bold">BCA</div>
+                1234567890 a.n Wilfredo Alexander Sutanto
+              </li>
+              <li class="list-group-item">
+                <div class="fw-bold">Mandiri</div>
+                0987654321 a.n Wilfredo Alexander Sutanto
+              </li>
+              <li class="list-group-item">
+                <div class="fw-bold">QRIS</div>
+                <img src="./img/qris2.png" alt="QRIS" class="img-thumbnail" width="150" />
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gifts Section End -->
+
+    <!-- Footer Section Start -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col text-center">
+            <small class="block">&copy; 2026 Wini Wedding. All Rights Reserved.</small>
+            <small class="block">Design by <a href="https://www.instagram.com/fredovz" target="_blank">@fredovz</a></small>
+            <ul class="mt-3">
+              <li>
+                <a href="https://www.instagram.com/fredovz"><i class="bi bi-instagram"></i></a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/@fredo4311"><i class="bi bi-youtube"></i></a>
+              </li>
+              <li>
+                <a href="https://www.x.com/@fredovz"><i class="bi bi-twitter-x"></i></a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/dm.fredoii"><i class="bi bi-facebook"></i></a>
+              </li>
+              <li>
+                <a href="https://www.tiktok.com/@fredovz"><i class="bi bi-tiktok"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <div id="audio-container">
+      <audio id="song" autoplay loop>
+        <source src="./audio/save-and-sound.mp3" type="audio/mp3" />
+      </audio>
+
+      <div class="audio-icon-wrapper" style="display: none">
+        <i class="bi bi-disc"></i>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Lightbox -->
+    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.5/dist/index.bundle.min.js"></script>
+
+    <!-- My JS -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
